@@ -1,0 +1,51 @@
+---
+name: graft
+description: Use when the user asks to graft something, when starting a branch for new work, or when the user explicitly asks to open, create, prepare, push, or submit a pull request for the current work, or to land or merge pull requests.
+---
+
+# Graft
+
+Start branches and open pull requests for the current work, following the release strategy the project uses. Land pull requests identified by the request or current task the same way, update the local checkout, and clean up their merged branches. Opening and landing each need their own explicit request. This skill touches release, version, and integration branches only by landing PRs into them. It does not create, delete, or merge them into each other, tag, or deploy.
+
+## Strategy
+
+Follow project branching guidance where it exists. Otherwise refresh remote branch information and use relevant PR history and branch activity to establish the source, target, and any follow-up branches for this change. Ask the user when the evidence leaves a routing decision unclear.
+
+Use branch names as clues to the references below, not proof of a strategy. Read the reference that fits the project's workflow for this change and follow its branching and PR-handling instructions, with project guidance taking precedence.
+
+| Branch clues                  | Reference                                                              |
+| ----------------------------- | ---------------------------------------------------------------------- |
+| `develop`                     | [Gitflow-like](branching-strategies/4-gitflow-like.md)                 |
+| `<major.minor>` such as `2.1` | [Maintenance branches](branching-strategies/3-maintenance-branches.md) |
+| `release/*`                   | [Release flow](branching-strategies/2-release-flow.md)                 |
+| No other branch clues         | [Trunk-based development](branching-strategies/1-trunk-based.md)       |
+
+Here and in the strategy files, `main` also stands for `master`, and `develop` for `dev`. In every strategy, `main` must always remain in a deployable state.
+
+## Branching
+
+Pull the base branch established for this change, then branch from it. Name the branch by the conventions evident in remote-tracking branches, otherwise use no prefix. Do not infer a prefix from the wording of the task.
+
+## Opening
+
+Target the branch the work was branched from. Resolve conflicts without introducing unrelated changes into any intended target. Never rebase.
+
+Give each PR a short imperative title naming the change and an empty description, and do not mark it as a draft, unless project guidance or the user says otherwise.
+
+If parts of the work belong to different targets, report it and wait for direction.
+
+Report the PR URL(s), the target of each, any branch still waiting on a follow-up PR, and any target where a PR could not be opened.
+
+## Landing
+
+Work out the expected sequence, including follow-up PRs and branch deletions. Propose any steps the user has not already authorized and obtain approval before carrying them out.
+
+Check the PR head's checks, reviews, and conversation for anything still running or requested, including asynchronous review tools. Merge only after all of it has finished and passed. If anything reports actionable findings, fails, or cannot be verified, report it and leave the PR unmerged.
+
+Squash merge unless the strategy says otherwise. When the user asks to preserve individual commits, use a merge commit. Where a merge commit applies, create it explicitly with `--no-ff`.
+
+Complete the sequence through PRs, applying the same readiness checks to each. Update each local target branch with `--ff-only` and finish on the final target branch.
+
+Once every intended PR has landed, delete the merged feature, hotfix, and cherry-pick branches locally and remotely. Before deleting a branch, confirm its tip is the merged PR head, since a squash merge does not mark the branch as merged.
+
+Report the result and anything left unfinished.
