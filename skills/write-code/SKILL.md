@@ -11,13 +11,13 @@ Reason broadly while planning, including material risks and edge cases. Apply th
 
 **Prefer the smallest clear implementation that is correct for supported, realistic use.** Treat defensive code as overengineering when it rechecks a guarantee already established by earlier code, protects internal code from unsupported use, or makes no difference to required behavior.
 
-Make one part of the code responsible for ensuring each guarantee is true. Check external or otherwise untrusted data when it first enters that part, then let later code rely on the guarantee instead of checking it again. Add a guard or other special handling only when supported behavior requires an outcome different from what would happen without it.
+Make one part of the code responsible for each guarantee: validate external or untrusted data once at entry, then let later code rely on it.
 
 Apply the same restraint to structure: keep a class, interface, or layer of indirection only when it is needed to preserve supported behavior, isolates an actual boundary, satisfies a required property, or makes the implementation clearer than the direct alternative.
 
 If several parts of the code must change only to pass information along, look for a design that leaves fewer parts involved.
 
-**Before finalizing, remove defensive code** that neither performs the initial validation of untrusted input nor implements required behavior, together with tests that exist only for that code.
+**Before finalizing, remove unnecessary defensive code** and any tests that exist only for it.
 
 ## Unweave
 
@@ -30,7 +30,7 @@ When the user invokes unweave or asks to simplify an existing implementation, es
 
 ## Method Complexity
 
-Methods should have one cohesive purpose and operate at a consistent level of abstraction. The method body should use the vocabulary of that purpose. Extract a cohesive part when its implementation requires the reader to change context or reason at a different level than the surrounding method. This applies even if the method is short or the extracted method is used once. Name extracted methods for the role, outcome, or guarantee they contribute to their caller.
+Keep each method at one cohesive purpose and level of abstraction. Extract a cohesive part when reading it forces a shift in context or abstraction level, even if the method is short or the extracted method is used once, and name it for the role, outcome, or guarantee it contributes to its caller.
 
 Treat ~20 lines of logic as a review signal, not a threshold: shorter methods may still mix purposes or abstraction levels.
 

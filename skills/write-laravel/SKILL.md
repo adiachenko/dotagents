@@ -5,8 +5,6 @@ description: Use when writing or reviewing code for a Laravel application or pac
 
 # Write Laravel
 
-Inspect the project's own guidance and neighboring code before changing or judging it. Follow established project conventions for architecture, test organization, and verification commands.
-
 ## Configuration
 
 - Treat configuration as trusted application input. Add validation only when supported behavior requires it, rather than merely to fail earlier or produce a friendlier error.
@@ -23,7 +21,7 @@ Inspect the project's own guidance and neighboring code before changing or judgi
 
 ## Database
 
-- Use Eloquent by default when working with database records. Use the query builder or raw SQL when Eloquent does not express the required query well.
+- Use Eloquent by default. Fall back to the query builder or raw SQL only when Eloquent cannot express the query cleanly.
 - Let Eloquent infer table names by convention unless there is strong reason to be explicit.
 - Prefer query methods on the Eloquent model over repositories that only wrap model calls.
 - Define a morph map for every polymorphic Eloquent association in a service provider's `boot()` method.
@@ -42,7 +40,6 @@ Read [references/database-migrations.md](references/database-migrations.md) when
 ## Exceptions
 
 - Let exceptions bubble to the framework or host-application boundary unless the current boundary meaningfully changes behavior through recovery, rollback, retry, fallback, or translation.
-- Reserve `finally` for guaranteed cleanup of resources such as locks, temporary files, and external handles.
 - Do not group failures under a shared type unless callers can handle them the same way or distinguish them by concrete type or explicit data. Do not use exception messages for control flow.
 - Leave lower-level exceptions untranslated unless the current boundary owns a more stable failure contract. When translating, preserve the original exception as the cause.
 - Let exceptions from caller-supplied callbacks and delegated application work propagate unchanged unless the current boundary owns their recovery semantics.
@@ -61,11 +58,4 @@ Apply these defaults when introducing a class or intentionally changing its purp
 - **Listeners.** Use an action followed by the `Listener` suffix, such as `SendInvitationMailListener`.
 - **Mailables.** Use a noun followed by the `Mail` suffix, such as `OrderConfirmationMail`.
 - **Notifications.** Use past tense followed by the `Notification` suffix, such as `EmployeeAccountCreatedNotification`.
-
-For application commands:
-
-- **Commands.** Mirror the `app:` Artisan signature, using kebab case for multiple words, such as `app:inventory:flush-records` → `Inventory\FlushRecordsCommand`.
-
-For package commands:
-
-- **Commands.** Mirror the Artisan signature, using kebab case for multiple words, such as `package:flush-records` → `FlushRecordsCommand`.
+- **Commands.** Mirror the Artisan signature using kebab case for multiple words: `app:inventory:flush-records` → `Inventory\FlushRecordsCommand` for application commands, and `package:flush-records` → `FlushRecordsCommand` for package commands.

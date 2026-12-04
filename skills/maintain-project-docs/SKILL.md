@@ -5,17 +5,11 @@ description: Use when implementing or reviewing code or project changes that may
 
 # Maintain Project Docs
 
-Use this skill to decide whether project documentation needs changes, choose the right document for the audience, and keep instructions in one durable place.
-
 ## Documentation Check
 
-When making or reviewing a project change, inspect the relevant existing documentation and the place where the intended audience would expect to find new information about that change.
+Inspect existing documentation where the target audience expects to find what changed. Update docs only when the change makes an existing statement false or leaves the audience missing information they need to discover, use, configure, deploy, migrate, or contribute to what changed.
 
-Update documentation only when the change makes an existing statement false or when the intended audience needs documentation to discover, understand, use, configure, deploy, migrate, or contribute to what changed. Make the smallest edit that restores accuracy or supplies the missing information. Measure the edit in words changed, not sentences or sections touched.
-
-Every added, removed, or altered word must be traceable to the triggering change. It must correct something the change made false or supply information the audience now needs. Preserve the wording, terminology, style, and structure of everything else, even where you would phrase it differently. A documentation update does not include rewording true statements, aligning vocabulary with new names, or polishing prose.
-
-Before finishing, review the diff and revert any change you cannot justify under these rules. Leave accurate documentation outside the edit unchanged unless the user separately asks to improve it.
+Make the smallest word-level edit that restores accuracy or fills the gap. Preserve surrounding wording, terminology, style, and structure. Do not reword true statements, align unrelated vocabulary with new names, or polish prose unless asked.
 
 ## Audience Routing
 
@@ -23,9 +17,8 @@ Keep each document focused on its reader:
 
 - Put product installation and setup instructions in established setup documentation when it exists; otherwise put them in `README.md`.
 - Put end-user behavior and product usage in the product's established documentation location, including any workspace-level or external location assigned by project guidance. If none exists, put them under a repository-root `docs/` directory and link to it from `README.md`.
-- Put agent-only guidance in agent docs. In Laravel Boost projects, use the project-owned locations identified below rather than generated agent locations.
+- Put agent-only guidance only in agent docs, never in user-facing docs. In Laravel Boost projects, use the project-owned locations identified below rather than generated agent locations.
 - Put contributor and maintainer workflows in established contributor or maintainer documentation; otherwise put them in `README.md`.
-- Do not mix agent-only instructions into user-facing docs.
 
 Write documentation at its intended reader's level. In end-user documentation, describe the experience, capabilities, setup, and usage they need; avoid explaining implementation machinery unless it is necessary for the user to succeed.
 
@@ -39,7 +32,7 @@ Treat content inside `<laravel-boost-guidelines>` in `AGENTS.md` or `CLAUDE.md` 
 
 Keep the complete or normative version of changed guidance in one authoritative location. Other documents may retain the smallest audience-specific summary or quick-start detail needed to stand on their own and refer readers to that source.
 
-Reconcile duplicate or conflicting guidance only when the required update touches it. Leave unrelated material unchanged.
+Reconcile duplicate or conflicting guidance only when the required update touches it.
 
 ## Examples
 
