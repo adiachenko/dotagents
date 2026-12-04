@@ -11,7 +11,7 @@ When the user asks to "runefold" instructions, treat it as feedback that they st
 
 When changing existing instructions, weigh the risk of reopening a failure they address against the flexibility gained. Shared intent alone does not make a broad principle an equivalent replacement.
 
-Not everything belongs in standing instructions. Do not turn one-offs into rules, and recommend a low-maintenance code, test, or tool change when that can prevent a recurring mechanical failure.
+Not everything belongs in standing instructions. Do not turn one-offs into rules. When a recurring mechanical failure can be prevented structurally, recommend low-maintenance enforcement over prose: architecture first, then types, then a lint or tool check whose error names the fix, then a test, and prose last for judgment calls. Drop a prose rule once structure enforces it.
 
 ## Situational Rules
 

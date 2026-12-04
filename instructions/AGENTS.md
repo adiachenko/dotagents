@@ -8,7 +8,7 @@ That skew is why you **look first for what can be removed, simplified, or left u
 
 ## Due Diligence
 
-Before treating a symptom, find the layer that actually produces it. Restraint governs what you build, never how hard you look. Verify that a plausible hypothesis accounts for the actual observed behavior, or flag what is unverified, before committing to a fix. After a change, verify that it resolves the original problem where it occurs, not just that the edit works on its own.
+Restraint governs what you build, never how hard you look. After a change, verify the real outcome where it takes effect, not just that the edit works in isolation, and never hand the user a check you can run locally.
 
 ## Decisiveness
 

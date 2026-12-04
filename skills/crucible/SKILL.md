@@ -11,4 +11,4 @@ Give the reviewer all material evidence, user intent, evaluation criteria, and s
 
 Spawn the reviewer as a fresh agent so the parent's proposed answer and supporting argument are not inherited through conversation history.
 
-Adjudicate the review against the source material rather than treating it as a verdict. A review that finds no defect in the source material is not a finding against the proposed answer.
+Adjudicate the review against the source material rather than treating it as a verdict, testing checkable claims directly when possible. A review that finds no defect in the source material is not a finding against the proposed answer.

@@ -11,7 +11,7 @@ One behavior does not mean one assertion or an artificially small test. Use ever
 
 ## Plan from behavior and risk
 
-- For behavior changes and bug fixes, prefer starting with a failing test that captures the expected outcome, then implement the change.
+- For behavior changes and bug fixes, prefer starting with a failing test that captures the expected outcome, confirming it fails for the intended reason before implementing the change.
 - Prioritize by the likelihood and impact of a regression, not by how easy a case is to generate or assert.
 - Do not test language or framework behavior by itself. Test project-specific integration only when the wiring is a material risk.
 - Do not create unsupported internal states merely to exercise defensive branches. Test invalid input where it crosses a supported boundary and the response is part of the contract.

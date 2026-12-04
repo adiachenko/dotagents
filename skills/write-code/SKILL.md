@@ -17,7 +17,13 @@ Apply the same restraint to structure: keep a class, interface, or layer of indi
 
 If several parts of the code must change only to pass information along, look for a design that leaves fewer parts involved.
 
+Prefer deriving values from existing state over storing copies that must be kept in sync.
+
 **Before finalizing, remove unnecessary defensive code** and any tests that exist only for it.
+
+## API Changes and Renames
+
+When reshaping an internal API with no external consumers, migrate callers and delete the old path in the same change instead of keeping compatibility shims or parallel paths. On renames or deletions, check non-symbol references (strings, config, docs).
 
 ## Unweave
 
@@ -47,7 +53,7 @@ Default to no comments. If code is surprising or carries a constraint, reshape i
 Keep a comment only when it falls under one of these exceptions (when in doubt, omit it):
 
 - Brief inline notes for non-obvious behavior forced by an external dependency, platform, or protocol you cannot reshape
-- Public API docblocks or directives that native syntax cannot express
+- Public API docblocks or tool directives that native syntax cannot express (never suppress a lint, type, or correctness check that catches a real bug)
 - Issue links explaining a constraint code cannot express
 
 ## PHP
