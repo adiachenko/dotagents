@@ -40,13 +40,22 @@ Treat ~20 lines of logic as a review signal, not a threshold: shorter methods ma
 - Multiple try/catch blocks or catch-and-retry patterns
 - Representation, protocol, or data-transformation details mixed with higher-level policy or orchestration
 
+## Comments
+
+Default to no comments. If code is surprising or carries a constraint, reshape it or encode the constraint in types, assertions, tests, or lint rules instead.
+
+Keep a comment only when it falls under one of these exceptions (when in doubt, omit it):
+
+- Brief inline notes for non-obvious behavior forced by an external dependency, platform, or protocol you cannot reshape
+- Public API docblocks or directives that native syntax cannot express
+- Issue links explaining a constraint code cannot express
+
 ## PHP
 
 - Do not declare a PHP class `final` unless it was already `final` before the edit.
 - Use `readonly` only where preventing reassignment is a design requirement.
 - Call global PHP functions directly; do not import them with `use function`.
 - Inline single-use locals when the resulting expression remains clear.
-- Use docblocks only when they add information native PHP declarations cannot express.
 - Add type declarations wherever compatible with PHP and framework contracts and conventions.
 - Treat acronyms as words (`HttpClient`, not `HTTPClient`) unless relevant comparable identifiers consistently use different casing.
 - Prefer string interpolation to `sprintf()` and concatenation. Omit braces around interpolated variables unless required.
