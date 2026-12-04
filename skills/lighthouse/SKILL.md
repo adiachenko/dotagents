@@ -1,9 +1,9 @@
 ---
-name: write-user-docs
+name: lighthouse
 description: Use when writing, restructuring, or evaluating end-user documentation for a product, package, or API, including deciding what to include or cut and comparing drafts.
 ---
 
-# Write User Docs
+# Lighthouse
 
 Judge documentation by what the reader can accomplish. Most facts about a system do not belong in its documentation. Keep a sentence only if it changes what the reader does or expects when performing the documented task. Delete the rest. Do not invent edge cases to justify keeping trivia.
 

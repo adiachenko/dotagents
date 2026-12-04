@@ -1,9 +1,9 @@
 ---
-name: write-laravel
+name: program-laravel
 description: Use when writing or reviewing code for a Laravel application or package, including tests. Do not use for planning, explaining, or diagnosing unless the task also changes the implementation.
 ---
 
-# Write Laravel
+# Program Laravel
 
 ## Configuration
 

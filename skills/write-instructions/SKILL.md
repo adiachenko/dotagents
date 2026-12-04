@@ -1,13 +1,13 @@
 ---
-name: write-agent-instructions
-description: "Use when the user asks to write, edit, review, evaluate, or discuss prompts, automations, skills, system prompts, `AGENTS.md`/`CLAUDE.md` rules, or other text that steers an AI agent, including when the user says `runefold`."
+name: write-instructions
+description: "Use when the user asks to write, edit, review, evaluate, or discuss prompts, automations, skills, system prompts, `AGENTS.md`/`CLAUDE.md` rules, or other text that steers an AI agent, including when the user says `unsteer`."
 ---
 
-# Write Agent Instructions
+# Write Instructions
 
 **Keep instructions short and avoid oversteering.** State the intent, explicit requirements, and only what the agent cannot infer or retrieve. Leave execution choices to runtime judgment rather than prescribing steps. When external docs or sources hold retrievable details, keep stable user guidance and point to the source.
 
-When the user asks to "runefold" instructions, treat it as feedback that they still oversteer or use more words than necessary.
+When the user asks to "unsteer" instructions, treat it as feedback that they still oversteer or use more words than necessary.
 
 When changing existing instructions, weigh the risk of reopening a failure they address against the flexibility gained. Shared intent alone does not make a broad principle an equivalent replacement.
 

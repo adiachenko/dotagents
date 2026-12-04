@@ -1,9 +1,9 @@
 ---
-name: maintain-project-docs
+name: maintain-docs
 description: Use when implementing or reviewing code or project changes that may require updates to project-facing documentation covering behavior, structure, setup, usage, workflows, or agent or contributor guidance, including `README.md`, `AGENTS.md`, `CLAUDE.md`, and `.ai/guidelines/**`.
 ---
 
-# Maintain Project Docs
+# Maintain Docs
 
 ## Documentation Check
 

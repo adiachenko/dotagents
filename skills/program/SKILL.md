@@ -1,9 +1,9 @@
 ---
-name: write-code
+name: program
 description: Use when writing or reviewing code, including tests. Do not use for planning, explaining, or diagnosing unless the task also changes the implementation. Also use when the user says "unweave" or asks to simplify an existing implementation.
 ---
 
-# Write Code
+# Program
 
 ## Restraint in Implementation
 
