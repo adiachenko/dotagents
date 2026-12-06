@@ -38,3 +38,7 @@ I skip Git worktrees because they fall short on multi-repo projects and anything
 `AGENTS.md` points agents to personal context inside my Obsidian vault (`~/Notes`). I curate that context manually with a lightweight index instead of relying on automatic memory so I can decide what gets retained and loaded.
 
 Outside of this setup, I run a small crew of Grok bots (with cute names, obviously) like Planny, Bingey, Recappy and so on. You can probably guess what each one does from the name. The split keeps auto-memory and other noise out of harnesses better suited for precise project work.
+
+## Credits
+
+[`blast-radius`](skills/blast-radius/SKILL.md) and [`reflect`](skills/reflect/SKILL.md) are adapted from [poteto](https://x.com/poteto)'s [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills) skills.

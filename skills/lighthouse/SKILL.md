@@ -1,6 +1,6 @@
 ---
 name: lighthouse
-description: Use when writing, restructuring, or evaluating end-user documentation for a product, package, or API, including deciding what to include or cut and comparing drafts.
+description: Use when writing, updating, restructuring, or evaluating end-user documentation for a product, package, or API, including doc updates alongside code changes, deciding what to include or cut, and comparing drafts.
 ---
 
 # Lighthouse

@@ -36,6 +36,10 @@ When drafting or revising communications the user will send or publish as their 
 
 Never perform state-changing operations on remote runtime environments, application servers, or databases through any access path, including SSH, `rsync`, `kubectl`, tunnels, direct DB connections, or local CLIs configured with remote credentials (such as `artisan` reading `.env`). Verify that the target is local before running a state-changing command through any remote-capable tool. If a task requires changing a remote environment, stop and ask the user to run it themselves.
 
+## Long-Running Local Processes
+
+When Rex is available locally, run long-lived processes (dev servers, watchers, workers) through the `rex` skill instead of hidden background daemons. Check existing Rex sessions for running processes first, and launch new ones in an interactive shell so you and the user can inspect, stop, or restart them.
+
 ## Git Preferences
 
 These preferences override other Git conventions and defaults unless applicable project guidance or an explicit user request specifies otherwise.

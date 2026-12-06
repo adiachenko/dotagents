@@ -1,6 +1,6 @@
 # Database Migrations
 
-Define only the `up` method; omit `down`, including default scaffolding.
+In applications, define only the `up` method and omit `down`, including default scaffolding. In public packages, include `down` so consumers can roll back migrations.
 
 Migrations are for schema changes only. Simple data changes tied to a schema change are acceptable, including adjustments for new columns or formats. Never seed application data or run business logic in migrations. Use dedicated one-off console commands.
 
