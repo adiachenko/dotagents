@@ -65,3 +65,7 @@ Keep a comment only when it falls under one of these exceptions (when in doubt, 
 - Add type declarations wherever compatible with PHP and framework contracts and conventions.
 - Treat acronyms as words (`HttpClient`, not `HTTPClient`) unless relevant comparable identifiers consistently use different casing.
 - Prefer string interpolation to `sprintf()` and concatenation. Omit braces around interpolated variables unless required.
+
+## Python
+
+- Run `ruff check` and `basedpyright` (via `uvx` if not on `PATH`) before finalizing Python changes, including standalone scripts, and verify against the target runtime interpreter.
