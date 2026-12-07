@@ -68,4 +68,5 @@ Keep a comment only when it falls under one of these exceptions (when in doubt, 
 
 ## Python
 
+- In standalone scripts, declare user-facing configuration defaults (such as paths, endpoints, and env-var fallbacks) as top-of-file constants rather than inlining literals inside `main()` or helper functions.
 - Run `ruff check` and `basedpyright` (via `uvx` if not on `PATH`) before finalizing Python changes, including standalone scripts, and verify against the target runtime interpreter.

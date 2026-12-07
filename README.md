@@ -21,9 +21,11 @@ These projects are also part of this setup but live in dedicated repositories:
 
 My skills are designed to be selected automatically, not treated as a command palette. Even workflows like Questline can be driven using special vocabulary like "waypoint" and "compass" rather than slash commands.
 
-## One source of truth across harnesses
+## Keeping harnesses in sync
 
-Locally, `~/.agents/` is the canonical home for `AGENTS.md` and universal skills. Codex, Antigravity, and OpenCode symlink directly to `~/.agents/AGENTS.md`, while Claude keeps regular-file synced copies of `CLAUDE.md` and universal skills for Cowork compatibility. Harness-specific skills stay in their own directories and mostly work around individual harness quirks like computer use (not very interesting on their own).
+`~/.agents/` holds `AGENTS.md` and all universal skills. Harness-specific skills stay in their own directories and mostly work around individual harness quirks like computer use (not very interesting on their own).
+
+Codex, Antigravity, and OpenCode symlink to `~/.agents/AGENTS.md`, while Claude uses regular-file copies of `CLAUDE.md` and universal skills for Cowork compatibility. I leave syncing them to `AGENTS.md` rules instead of a script. Keeping it in prose preserves the context across every harness and leaves room for judgment in unclear cases, rather than hiding the intent behind brittle code. It's the same principle behind my [`write-instructions`](skills/write-instructions/SKILL.md) skill: I prefer minimal rules that trust the agent at runtime over rigid, over-specified procedures I have to maintain.
 
 ## Why not a multi-harness wrapper?
 
@@ -33,9 +35,9 @@ I'd rather use each harness natively than sit behind a wrapper trying to be all 
 
 I skip Git worktrees because they fall short on multi-repo projects and anything needing isolated runtime state. I just keep a few clones side by side, each with its own environment (managed with the `realm` skill).
 
-## Personal context and automations
+## Memory and automations
 
-`AGENTS.md` points agents to personal context inside my Obsidian vault (`~/Notes`). I curate that context manually with a lightweight index instead of relying on automatic memory so I can decide what gets retained and loaded.
+Instead of relying on automatic memory, I keep two explicit stores so I can decide what gets retained and loaded. `AGENTS.md` points to manually curated personal context (preferences, setup, background) in my Obsidian vault (`~/Notes`), organized into topic notes with a short table of contents. For project decisions and rationale that accumulate over time, the [`logbook`](skills/logbook/SKILL.md) skill records entries on request in plain Markdown backed by a local SQLite FTS5 search index.
 
 Outside of this setup, I run a small crew of Grok bots (with cute names, obviously) like Planny, Bingey, Recappy and so on. You can probably guess what each one does from the name. The split keeps auto-memory and other noise out of harnesses better suited for precise project work.
 
