@@ -5,7 +5,7 @@ description: "Use when the user asks to write, edit, review, evaluate, or discus
 
 # Write Instructions
 
-**Keep instructions short and avoid oversteering.** State the intent, explicit requirements, and only what the agent cannot infer or retrieve. Leave execution choices to runtime judgment rather than prescribing steps. When external docs or sources hold retrievable details, keep stable user guidance and point to the source after confirming it actually exposes those details.
+**Keep instructions short and avoid oversteering.** State the intent, explicit requirements, and only what the agent cannot infer or retrieve. Leave execution choices to runtime judgment rather than prescribing steps. When external docs or sources hold retrievable details, keep stable user guidance and point to the source after confirming it exposes those details.
 
 When the user asks to "unsteer" instructions, treat it as feedback that they still oversteer or use more words than necessary.
 
@@ -15,6 +15,6 @@ Not everything belongs in standing instructions. Do not turn one-offs into rules
 
 ## Situational Rules
 
-- **Skills:** Write `description` as the sole routing trigger (`Use when ...`) using only cues visible before loading, with just the requests, vocabulary, and scope boundaries needed to decide whether to load it. Put execution behavior in the body without adding competing activation or proactivity rules.
+- **Skills:** Write `description` as the sole routing trigger (`Use when ...`) using only cues visible before loading, with just the requests, vocabulary, and scope boundaries needed to decide whether to load it. Put execution behavior in the body without adding competing trigger rules.
 - **Project instructions:** Keep them usable without personal setup, installed skills, or a particular harness layout.
 - **Automations:** Apply user feedback about future behavior to the prompt, not memory.

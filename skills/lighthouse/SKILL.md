@@ -9,7 +9,7 @@ Judge documentation by what the reader can accomplish. Most facts about a system
 
 - **Document the public contract.** Cover what readers call, configure, run, implement, and observe. Include implementation or lifecycle details only when they affect correct use or explain an observable outcome. Put material limits beside the guarantees they qualify.
 
-- **Assume the intended reader understands the ecosystem's ordinary conventions.** Explain product-specific behavior, required choices, and surprising constraints.
+- **Assume the intended reader understands the ecosystem's ordinary conventions.** Explain product-specific behavior, required choices, and surprising constraints. Skip routine validation checks and low-probability edge cases that runtime errors already surface.
 
 - **Lead with the path most readers should use.** Introduce alternatives where they serve a concrete task or decision.
 
