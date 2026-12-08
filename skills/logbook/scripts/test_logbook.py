@@ -300,6 +300,7 @@ class LogbookTest(unittest.TestCase):
 
         self.assertIn("add", root_help)
         self.assertIn("update", root_help)
+        self.assertIn("syncs automatically", root_help)
         self.assertIn("body only on stdin", add_help)
         self.assertIn("replaces the full body", update_help)
         self.assertIn("ANDed", search_help)

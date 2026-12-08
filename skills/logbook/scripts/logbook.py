@@ -491,7 +491,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_show.add_argument("target", help="Filename or unique substring.")
 
     sub.add_parser("tags", parents=[common], help="List existing tags sorted by frequency.")
-    sub.add_parser("reindex", parents=[common], help="Delete and rebuild the local SQLite FTS5 cache.")
+    sub.add_parser("reindex", parents=[common], help="Rebuild the local SQLite FTS5 cache for recovery (the index syncs automatically).")
 
     return parser
 
