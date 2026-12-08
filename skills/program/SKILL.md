@@ -19,11 +19,9 @@ If several parts of the code must change only to pass information along, look fo
 
 Prefer deriving values from existing state over storing copies that must be kept in sync.
 
-**Before finalizing, remove unnecessary defensive code** and any tests that exist only for it.
-
-## API Changes and Renames
-
 When reshaping an internal API with no external consumers, migrate callers and delete the old path in the same change instead of keeping compatibility shims or parallel paths. On renames or deletions, check non-symbol references (strings, config, docs).
+
+**Before finalizing, remove unnecessary defensive code** and any tests that exist only for it.
 
 ## Unweave
 
