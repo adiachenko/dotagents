@@ -14,10 +14,10 @@ Read and write entries through `logbook` (or [scripts/logbook.py](scripts/logboo
 
 ## What Belongs in an Entry
 
-Keep only non-derivable context a future session would otherwise lose: a decision and its tradeoffs, a ruled-out path, or a verified root cause. Exclude routine code changes (Git owns those), volatile TODOs, unverified hypotheses, and stable personal preferences or setup facts. If a request is really a stable preference or setup fact, suggest updating Personal Context instead of duplicating it here.
+Keep only non-derivable context a future session would otherwise lose: decisions the user made or actively shaped (with their tradeoffs), ruled-out paths, or verified root causes. Exclude the agent's own internal implementation choices or intermediate drafts that the user did not weigh in on, routine code changes (Git owns those), volatile TODOs, unverified hypotheses, and stable personal preferences or setup facts. If a request is really a stable preference or setup fact, suggest updating Personal Context instead of duplicating it here.
 
 ## Entry Body
 
-Keep each entry brief, focused on one topic, and flat (no subheadings, boilerplate or bold-label templates, or chronological narration).
+Keep each entry focused on one topic, flat (no subheadings, boilerplate or bold-label templates, or chronological narration), and roughly 60-150 words.
 
-Lead with what was decided, proven, or deliberately left unchanged, then explain the deciding rationale in a few standalone bullets (or a short paragraph when a single point suffices). Capture the active premises that determine when the conclusion still holds, plus any rejected alternatives, accepted downsides, or revisit triggers worth remembering, without raw dead-end logs. Use exact tool, project, and concept names so each statement makes sense on its own in short full-text search snippets.
+Lead with what was decided, proven, or deliberately left unchanged, then give only the deciding rationale in a few short standalone bullets (or a short paragraph when a single point suffices). Include active premises, rejected alternatives, accepted downsides, or revisit triggers only when they materially affect future work, without raw dead-end logs. Use exact tool, project, and concept names so each statement makes sense on its own in search snippets.
