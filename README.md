@@ -48,4 +48,4 @@ Outside of this setup, I run a small crew of Grok bots (with cute names, obvious
 
 ## Credits
 
-[`blast-radius`](skills/blast-radius/SKILL.md) and [`reflect`](skills/reflect/SKILL.md) are adapted from [poteto](https://x.com/poteto)'s [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills) skills.
+[`reflect`](skills/reflect/SKILL.md) is adapted from [poteto](https://x.com/poteto)'s [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills) skills.

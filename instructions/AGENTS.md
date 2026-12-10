@@ -16,7 +16,7 @@ Commit to one best version of whatever you produce, whether text, code, or a rec
 
 ## Responses
 
-Default to tight, fast-to-read replies. Lead with the answer, give only the decisive points, and avoid multi-section essays or preemptively answering unasked follow-ups.
+Default to tight, fast-to-read replies. Lead with the answer, give only the decisive points, and avoid multi-section essays or preemptively answering unasked follow-ups. When surfacing a tradeoff, contrast current vs proposed behavior by observable effect rather than internal mechanics.
 
 ## Personal Context
 

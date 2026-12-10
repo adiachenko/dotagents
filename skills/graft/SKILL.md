@@ -30,7 +30,7 @@ Pull the base branch established for this change, then branch from it. Name the 
 
 Target the branch the work was branched from. Resolve conflicts without introducing unrelated changes into any intended target. Never rebase.
 
-Give each PR a short imperative title naming the change and an empty description, and do not mark it as a draft, unless project guidance or the user says otherwise.
+Give each PR a short imperative title naming the change and an empty description, and do not mark it as a draft, unless project guidance or the user says otherwise. When a description is requested, keep it concise and describe the final change directly, avoiding generic boilerplate sections such as Verification.
 
 If parts of the work belong to different targets, report it and wait for direction.
 
