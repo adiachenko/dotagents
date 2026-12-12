@@ -1,6 +1,6 @@
 ---
 name: graft
-description: Use when the user asks to graft something, when starting a branch for new work, or when the user explicitly asks to open, create, prepare, push, or submit a pull request for the current work, or to land or merge pull requests.
+description: Use when the user asks to graft something, when starting a branch for new work, or when the user explicitly asks to draft, open, create, prepare, push, or submit a pull request or its description, or to land or merge pull requests.
 ---
 
 # Graft
@@ -30,7 +30,7 @@ Pull the base branch established for this change, then branch from it. Name the 
 
 Target the branch the work was branched from. Resolve conflicts without introducing unrelated changes into any intended target. Never rebase.
 
-Give each PR a short imperative title naming the change and an empty description, and do not mark it as a draft, unless project guidance or the user says otherwise. When a description is requested, keep it concise and describe the final change directly, avoiding generic boilerplate sections such as Verification.
+Give each PR a short imperative title naming the change and a concise description, and do not mark it as a draft, unless project guidance or the user says otherwise. Describe the final change directly from the reader's view rather than the implementer's, leaving out internal machinery and raw supporting detail. For a bug fix, briefly state both the observable problem and the fix, usually within a single short paragraph. Keep the structure simple enough that it needs no headings or boilerplate sections, and do not include a verification checklist.
 
 If parts of the work belong to different targets, report it and wait for direction.
 

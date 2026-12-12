@@ -5,6 +5,8 @@ description: Use when writing or reviewing code, including tests. Do not use for
 
 # Program
 
+Project guidance and tooling override the rules below. Existing code overrides the comment and language style defaults only when it follows a uniform project convention.
+
 ## Restraint in Implementation
 
 Reason broadly while planning, including material risks and edge cases. Apply this restraint only to implementation.
@@ -31,6 +33,11 @@ When the user invokes unweave or asks to simplify an existing implementation, es
 
 - Prefer guard clauses and straight-line control flow; keep nesting shallow.
 - Use separate operations instead of boolean parameters that select distinct behaviors.
+
+## Error Handling
+
+- Before adding an exception or error branch, check whether the condition can be defined out of existence (such as idempotent deletes/teardown or nullable/typed results for expected states) or masked at a lower layer, without weakening safety, durability, ordering, or operational visibility guarantees.
+- Do not use exceptions for normal control flow or internal signaling when a return value, nullable lookup, or structured property expresses the state directly.
 
 ## Method Complexity
 

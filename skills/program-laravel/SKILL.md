@@ -5,6 +5,8 @@ description: Use when writing or reviewing code for a Laravel application or pac
 
 # Program Laravel
 
+Project guidance and tooling override the rules below. Existing code overrides the style and structural defaults only when it follows a uniform project convention.
+
 ## Configuration
 
 - Treat configuration as trusted application input. Add validation only when supported behavior requires it, rather than merely to fail earlier or produce a friendlier error.
@@ -49,7 +51,7 @@ Read [references/database-migrations.md](references/database-migrations.md) when
 
 ## Class Conventions
 
-Apply these defaults when introducing a class or intentionally changing its purpose, structure, or name. Project guidance or a class family used consistently across the relevant area overrides them; one existing class does not establish a convention. Do not widen the task to retrofit unrelated classes.
+Apply these defaults when introducing a class or intentionally changing its purpose, structure, or name.
 
 - **Controllers.** Use invokable controllers named `VerbNounController`, such as `StorePostController`. Avoid noun-first names such as `PostController`.
 - **Events.** Tense conveys timing. Use progressive before (`RequestSending`) and past tense after (`Registered`).
