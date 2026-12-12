@@ -1,6 +1,6 @@
 ---
 name: program
-description: Use when writing or reviewing code, including tests. Do not use for planning, explaining, or diagnosing unless the task also changes the implementation. Also use when the user says "unweave" or asks to simplify an existing implementation.
+description: Use when writing or reviewing code, including tests. Do not use for planning, explaining, or diagnosing unless the task also changes the implementation.
 ---
 
 # Program
@@ -15,7 +15,7 @@ Reason broadly while planning, including material risks and edge cases. Apply th
 
 Make one part of the code responsible for each guarantee: validate external or untrusted data once at entry, then let later code rely on it.
 
-Apply the same restraint to structure: keep a class, interface, or layer of indirection only when it is needed to preserve supported behavior, isolates an actual boundary, satisfies a required property, or makes the implementation clearer than the direct alternative.
+Apply the same restraint to structure: keep a class, interface, or layer of indirection only when it is needed to preserve supported behavior, isolates an actual boundary, satisfies a required property, or makes the implementation clearer than the direct alternative. Do not infer a contract from how the current code is organized, do not split a cohesive class to satisfy a formal reading of SRP, and prefer removing or collapsing unnecessary structure over adding replacement abstractions.
 
 If several parts of the code must change only to pass information along, look for a design that leaves fewer parts involved.
 
@@ -23,11 +23,7 @@ Prefer deriving values from existing state over storing copies that must be kept
 
 When reshaping an internal API with no external consumers, migrate callers and delete the old path in the same change instead of keeping compatibility shims or parallel paths. On renames or deletions, check non-symbol references (strings, config, docs).
 
-**Before finalizing, remove unnecessary defensive code** and any tests that exist only for it.
-
-## Unweave
-
-When the user invokes unweave or asks to simplify an existing implementation, establish supported behavior and authoritative constraints from the request, documentation, recorded agreements and specifications, tests, and actual uses. Do not infer a contract from how the current code is organized. Within the requested scope, choose the simplest clear design that satisfies that behavior and those constraints. Prefer deletion, inlining, merging, or a fitting existing convention over adding replacement code or structure. Finish only when everything left in scope meets the structural rules above. Do not merge readable methods merely to reduce indirection or method count. Do not split a cohesive class to satisfy a formal reading of SRP. Verify the result against the supported behavior and every affected constraint. Revise or remove tests whose assertions encode only discarded implementation details or invented behavior.
+**Before finalizing, remove unnecessary defensive code** and revise or remove tests that exist only for defensive code, discarded implementation details, or invented behavior.
 
 ## Control Flow
 
@@ -61,17 +57,13 @@ Keep a comment only when it falls under one of these exceptions (when in doubt, 
 - Public API docblocks or tool directives that native syntax cannot express (never suppress a lint, type, or correctness check that catches a real bug)
 - Issue links explaining a constraint code cannot express
 
-## PHP
+## Languages and Frameworks
 
-- Do not declare a PHP class `final` unless it was already `final` before the edit.
-- Use `readonly` only where preventing reassignment is a design requirement.
-- Call global PHP functions directly; do not import them with `use function`.
-- Inline single-use locals when the resulting expression remains clear.
-- Add type declarations wherever compatible with PHP and framework contracts and conventions.
-- Treat acronyms as words (`HttpClient`, not `HTTPClient`) unless relevant comparable identifiers consistently use different casing.
-- Prefer string interpolation to `sprintf()` and concatenation. Omit braces around interpolated variables unless required.
+### PHP
 
-## Python
+Read [references/php.md](references/php.md) when writing or reviewing PHP or Laravel code.
+
+### Python
 
 - In standalone scripts, define configuration defaults as top-of-file constants.
 - When no linter or type-checker is configured, run `ruff check` and `basedpyright` on changes.
