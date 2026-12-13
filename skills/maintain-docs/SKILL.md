@@ -9,7 +9,7 @@ description: Use when implementing or reviewing code or project changes that may
 
 Inspect existing documentation where the target audience expects to find what changed. Update docs only when the change makes an existing statement false or leaves the audience missing information they need to discover, use, configure, deploy, migrate, or contribute to what changed.
 
-Make the smallest word-level edit that restores accuracy or fills the gap. Preserve surrounding wording, terminology, style, and structure. Do not reword true statements, align unrelated vocabulary with new names, or polish prose unless asked.
+Make the smallest word-level edit that restores accuracy or fills the gap. Preserve surrounding wording and structure. Do not reword true statements, align unrelated vocabulary with new names, or polish prose unless asked.
 
 ## Audience Routing
 

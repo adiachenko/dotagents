@@ -1,6 +1,6 @@
 # Maintenance branches
 
-Typical for projects that must support several versions in parallel, such as frameworks, runtimes, Docker images, or operating systems.
+Typical for projects that must support several versions in parallel, such as frameworks or runtimes.
 
 `main` is the development line. `<major.minor>` version branches (for example, `2.1`) are cut from it for each version that needs ongoing support, and patch releases are tagged from them (for example, `v2.1.1`). They are never merged back and are deleted at end of life.
 

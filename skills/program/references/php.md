@@ -51,7 +51,7 @@ Give every foreign key an explicit `nullOnDelete()`, `cascadeOnDelete()`, or `re
 - **Many-to-Many Relationships.** Use `cascadeOnDelete()` for pivot-table foreign keys.
 - **Owned Children.** Use `cascadeOnDelete()` when the child is inseparable from its parent and has no independent meaning.
 - **Optional References.** Use `nullOnDelete()` for nullable descriptive, attribution, or non-owning references. Treat this as the default for `*_by`, `assigned_to`, `owner_id`, `parent_id`, and `last_*_id` columns.
-- **Business-Critical or Historical Records.** Use `restrictOnDelete()` or soft deletes for financial, audit, security, legal, or historical data.
+- **Business-Critical or Historical Records.** Use `restrictOnDelete()` or soft deletes for business-critical or historical data (such as financial or audit records).
 - **Shared or Polymorphic Resources.** Never cascade deletion through a resource referenced by multiple parents.
 - **Tie-Breaker.** Cascade owned data, null non-owning references, and restrict deletion only for a clear business reason.
 
