@@ -41,7 +41,7 @@ I skip Git worktrees because they fall short on multi-repo projects and anything
 
 Instead of relying on automatic memory, I prefer to control what gets saved and when it's used:
 
-- **Personal context:** Curated topic notes on stable preferences, setup, and background in my Obsidian vault, with a short table of contents that `AGENTS.md` points to.
+- **Personal context:** Curated topic notes on stable preferences, setup, and background in Google Drive, with a short table of contents that `AGENTS.md` points to.
 - **Logbook:** Decisions and rationale that accumulate over time, recorded on demand by the [`logbook`](skills/logbook/SKILL.md) skill in plain Markdown backed by an SQLite search index.
 
 Outside of this setup, I run a small crew of Grok bots (with cute names, obviously) like Planny, Bingey, Recappy and so on. You can probably guess what each one does from the name. The split keeps auto-memory and other noise out of harnesses better suited for precise project work.

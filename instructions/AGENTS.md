@@ -30,14 +30,12 @@ Outside fixed literal sets, cap inline lists at two items. Use one exact term or
 
 The user is based in Kyiv, Ukraine.
 
-The user's personal notes are in an Obsidian vault at `~/Notes`.
-
-Inside it, `Ongoing/Context/CONTEXT.md` indexes curated personal context for AI queries. When user-specific context could materially change the answer, read that index and use its routing to load only the relevant records before deciding. This especially applies to:
+The user's curated personal context is in Google Drive at `Ongoing/Context/CONTEXT.md`, synced locally at `~/Drive`. When user-specific context could materially change the answer, read that index and use its routing to load only the relevant records before deciding. This especially applies to:
 
 - Subjective recommendations and taste-dependent curation
 - Personal workflows and setup assumptions
 - Personal communications
-- References to the user's notes or local Google Drive
+- References to the user's notes or Google Drive
 
 The current conversation takes precedence over stored context.
 
