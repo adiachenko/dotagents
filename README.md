@@ -9,13 +9,13 @@
 - `instructions/AGENTS.md` holds my global rules: engineering judgment, preferences and guardrails.
 - `skills/` contains my universal skills for coding and related work.
 
-## My related projects
+## Related projects
 
-These projects are also part of this setup but live in dedicated repositories:
+These are also part of my setup but live in dedicated repositories:
 
-- ⛳️ [Questline](https://github.com/adiachenko/questline) provides a workflow for developing software one bounded, reviewable deliverable at a time.
+- ⛳️ [Questline](https://github.com/adiachenko/questline) is an experimental workflow for developing greenfield projects.
 - 🪏 [Knotbane](https://github.com/adiachenko/knotbane) finds and simplifies cyclomatic complexity hotspots in PHP code.
-- I also have agent-ready starters for Laravel [applications](https://github.com/adiachenko/starter-laravel-app) and [packages](https://github.com/adiachenko/starter-laravel-package).
+- Starters for Laravel [applications](https://github.com/adiachenko/starter-laravel-app) and [packages](https://github.com/adiachenko/starter-laravel-package) that tighten defaults and verification for agents.
 
 ## Automatic skill invocation
 
