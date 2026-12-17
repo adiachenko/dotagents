@@ -29,22 +29,14 @@ Codex, Antigravity, and OpenCode symlink to `~/.agents/AGENTS.md`, while Claude 
 
 I leave syncing those copies to `AGENTS.md` rules instead of a script, so every harness sees the intent and can use judgment in unclear cases. It's the same principle behind [`write-instructions`](skills/write-instructions/SKILL.md): minimal rules that trust the agent at runtime over rigid procedures to maintain.
 
-## Why not a multi-harness wrapper?
-
-I'd rather use each harness natively than sit behind a wrapper trying to be all of them at once. So far, shared rules and skills in `~/.agents/` have given me plenty of consistency without trading away clean native setups.
-
-## Clones over Git worktrees
-
-I skip Git worktrees because they fall short on multi-repo projects and anything needing isolated runtime state. I just keep a few clones side by side, each with its own environment (managed with the `realm` skill).
-
 ## Memory and automations
 
 Instead of relying on automatic memory, I prefer to control what gets saved and when it's used:
 
 - **Personal context:** Curated topic notes on stable preferences, setup, and background in Google Drive, with a short table of contents that `AGENTS.md` points to.
-- **Logbook:** Decisions and rationale that accumulate over time, recorded on demand by the [`logbook`](skills/logbook/SKILL.md) skill in plain Markdown backed by an SQLite search index.
+- **Logbook:** Sparse log of important decisions and their rationale, saved only when I ask via the [`logbook`](skills/logbook/SKILL.md) skill in plain Markdown backed by a local SQLite search index.
 
-Outside of this setup, I run a small crew of Grok bots (with cute names, obviously) like Planny, Bingey, Recappy and so on. You can probably guess what each one does from the name. The split keeps auto-memory and other noise out of harnesses better suited for precise project work.
+Outside of this setup, I run a small crew of single-purpose bots for ongoing responsibilities (like searching for things I might like). The split keeps auto-memory and other noise out of harnesses better suited for precise project work.
 
 ## Credits
 

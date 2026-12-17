@@ -5,7 +5,7 @@ description: Use when the user asks to graft something, when starting a branch f
 
 # Graft
 
-Start branches and open pull requests for the current work, following the release strategy the project uses. Land pull requests identified by the request or current task the same way, update the local checkout, and clean up their merged branches. Opening and landing each need their own explicit request. This skill touches release, version, and integration branches only by landing PRs into them. It does not create, delete, or merge them into each other, tag, or deploy.
+Start branches and open pull requests for the current work, following the release strategy the project uses. Land pull requests identified by the request or current task the same way, update the local checkout, and clean up their merged branches. Opening a PR never authorizes landing it. Asking to land work without an open PR authorizes preparing and opening it first when the target is clear. This skill touches release, version, and integration branches only by landing PRs into them. It does not create, delete, or merge them into each other, tag, or deploy.
 
 ## Strategy
 
